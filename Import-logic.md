@@ -12,4 +12,4 @@ If (number and league) match, but not derbyname
      - If Yes, create a new affiliation record for that name
      - If No, prompt as above
 
- ** Make sure PlayerAffiliation records are written for default effective/expiry if they're new, only expire records as needed	
+** Make sure PlayerAffiliation records are written for default effective/expiry if they're new, only expire records as needed	
