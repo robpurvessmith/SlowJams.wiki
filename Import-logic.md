@@ -6,7 +6,7 @@ If (number and league) don't match, and derbyname doesn't exist anywhere, prompt
   - A = assign new for all unmatched players in current League
 
 If (number and league) match, but not derbyname
-  - Prompt for any matching number/league combos (in effect) to determine if DerbyName changed.
+  - Prompt for any matching number/league combos (that are valid as of current datetime) to determine if DerbyName changed.
     - If yes, expire existing and set a new row for current derby name
     - If no, look up DerbyName in PlayerAffiliation, prompt for any matches to see if it's the same player in a new league
      - If Yes, create a new affiliation record for that name
